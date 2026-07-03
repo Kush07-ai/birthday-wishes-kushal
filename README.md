@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🎉 Birthday Wishes & Music Card Website
 
-# Run and deploy your AI Studio app
+A personalized birthday wishes website created for my friend Kushal.
 
-This contains everything you need to run your app locally.
+## 🌐 Live Demo
+https://birthday-wishes-music-card-5257414543.asia-southeast1.run.app
 
-View your app in AI Studio: https://ai.studio/apps/c283791a-896b-4ab4-9e60-96da83509f33
+## ✨ Features
+- Interactive Birthday Card
+- Music Player
+- Teddy Bear Gift
+- QR Code Sharing
+- Photo Upload & Gallery
+- Confetti Animations
+- Mobile Responsive Design
 
-## Run Locally
+## 🛠️ Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Google AI Studio
+- GitHub
 
-**Prerequisites:**  Node.js
+## 📸 Screenshots
+(Add screenshots here later)
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🚀 Author
+kushal Bhilavekar
