@@ -1,0 +1,11 @@
+{
+  "name": "Birthday Wishes & Music Card",
+  "description": "A beautiful, interactive birthday greeting card and dynamic music player featuring custom synth-tracks, balloon popping, candle blowing, confetti, and MP3 uploading.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
